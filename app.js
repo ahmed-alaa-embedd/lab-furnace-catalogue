@@ -10,10 +10,10 @@
       detail: "Muffle furnaces are used when samples need to be heated inside an insulated chamber. The right selection depends on the working temperature, chamber dimensions, sample load, heating profile and controller requirements."
     },
     {
-      id: "tube-furnace", name: "Tube Furnace", category: "furnaces", categoryLabel: "FURNACE",
-      image: "assets/tube-furnace.svg", alt: "Illustration of a horizontal laboratory tube furnace",
-      summary: "A tubular heating arrangement for samples that require a defined heated zone or process tube.",
-      detail: "Tube furnace configurations can differ by tube material, tube diameter, heated length, working-zone uniformity and atmosphere requirements. Share your sample and process conditions to identify a suitable configuration."
+      id: "Digital-hot-plate", name: "Digital hot plate", category: "heating", categoryLabel: "BENCHTOP HEATING",
+      image: "assets/Digital-hot-plate.svg", alt: "Illustration of a laboratory electric digital hot plate",
+      summary: "Bench-top surface heating for routine laboratory sample preparation and heating tasks with smart digital interface.",
+      detail: "Hot plates are selected according to the required surface dimensions, temperature range, heating power, control method and the vessels used in the application. Confirm compatibility between the vessel and the selected heating surface."
     },
     {
       id: "hot-plate", name: "Laboratory Hot Plate", category: "heating", categoryLabel: "BENCHTOP HEATING",

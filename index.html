@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2c">
+  <meta name="description" content="Explore laboratory electric heating equipment including muffle furnaces, hot plates, drying ovens, tube furnaces, heating mantles and water baths.">
+  <meta property="og:title" content="Laboratory Heating Equipment | Product Catalogue">
+  <meta property="og:description" content="A product catalogue for laboratory electric heating equipment. Browse product families and request a quotation.">
+  <meta property="og:type" content="website">
+  <title>Laboratory Heating Equipment | Product Catalogue</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Homepage">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M9 30V12.5A3.5 3.5 0 0 1 12.5 9h15a3.5 3.5 0 0 1 3.5 3.5V30H9Z" stroke="currentColor" stroke-width="2"/><path d="M14 25V16h12v9H14Z" stroke="currentColor" stroke-width="2"/><path d="M17 21c1.8-1.3 1.8-3.2 0-4.8M21 22c1.8-1.3 1.8-3.2 0-4.8M25 21c1.8-1.3 1.8-3.2 0-4.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M15 30v2m10-2v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-copy"><strong data-brand>YOUR COMPANY</strong><small>LABORATORY EQUIPMENT</small></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#products">Products</a>
+        <a href="#solutions">What we offer</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Request a quote <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> LABORATORY ELECTRIC HEATING EQUIPMENT</p>
+          <h1>Heat with purpose.<br><span>Work with precision.</span></h1>
+          <p class="hero-text">Explore electric heating equipment for laboratory workflows, material testing and controlled thermal processes.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#products">Explore equipment <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#contact">Discuss your requirements <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-dot"></span> Product configurations and specifications are confirmed per model.</div>
+        </div>
+        <div class="hero-visual" aria-label="Illustration of a laboratory electric muffle furnace" role="img">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-glow"></div>
+          <img src="assets/hero-furnace.svg" alt="Illustration of an electric laboratory furnace">
+          <div class="hero-tag hero-tag-top"><span class="tag-icon">⌁</span><span><b>Heating equipment</b><small>Product catalogue</small></span></div>
+          <div class="hero-tag hero-tag-bottom"><span class="tag-check">✓</span><span><b>Technical enquiries</b><small>Request model details</small></span></div>
+          <div class="hero-index">01 <i></i> 06</div>
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <section class="category-ribbon" aria-label="Equipment categories">
+      <div class="container ribbon-inner">
+        <span>MUFFLE FURNACES</span><i></i><span>HOT PLATES</span><i></i><span>DRYING OVENS</span><i></i><span>TUBE FURNACES</span><i></i><span>HEATING MANTLES</span><i></i><span>WATER BATHS</span>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading products-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> PRODUCT RANGE</p>
+            <h2>Equipment for the<br><span>work that matters.</span></h2>
+          </div>
+          <p class="section-intro">Browse the equipment families below. Open a product to review the key selection points, then send an enquiry for the right configuration.</p>
+        </div>
+
+        <div class="catalogue-tools">
+          <div class="filter-list" role="group" aria-label="Filter products">
+            <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">All equipment <span>06</span></button>
+            <button class="filter-chip" type="button" data-filter="furnaces" aria-pressed="false">Furnaces</button>
+            <button class="filter-chip" type="button" data-filter="heating" aria-pressed="false">Heating</button>
+            <button class="filter-chip" type="button" data-filter="ovens" aria-pressed="false">Ovens & baths</button>
+          </div>
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input type="search" id="product-search" placeholder="Search equipment" autocomplete="off" aria-label="Search equipment">
+          </label>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-icon">⌕</div>
+          <h3>No matching equipment</h3>
+          <p>Try another search term or select a different category.</p>
+          <button class="text-button" id="clear-search" type="button">Clear filters <span>↗</span></button>
+        </div>
+
+        <div class="catalogue-footnote"><span class="footnote-mark">i</span> The catalogue presents equipment families. Available models, materials, dimensions and performance specifications must be confirmed for each quotation.</div>
+      </div>
+    </section>
+
+    <section class="process-band" id="solutions">
+      <div class="container process-inner">
+        <div class="process-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> FROM REQUIREMENT TO EQUIPMENT</p>
+          <h2>Start with your<br><span>process requirements.</span></h2>
+          <p>Choosing laboratory heating equipment starts with understanding the sample, process and operating conditions.</p>
+          <a class="button button-outline-light" href="#contact">Talk through your application <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="process-steps">
+          <article class="process-step"><span class="step-number">01</span><div><h3>Define the application</h3><p>Share the process, sample type, working temperature and intended use.</p></div><span class="step-arrow">↗</span></article>
+          <article class="process-step"><span class="step-number">02</span><div><h3>Select the configuration</h3><p>Review capacity, chamber or surface size, control options and power requirements.</p></div><span class="step-arrow">↗</span></article>
+          <article class="process-step"><span class="step-number">03</span><div><h3>Request a quotation</h3><p>Send your requirements to receive model information and a quotation discussion.</p></div><span class="step-arrow">↗</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-visual-frame"><img src="assets/lab-equipment-lineup.svg" alt="Illustration of laboratory heating equipment"></div>
+          <div class="about-stamp"><span>LAB</span><b>HEATING<br>EQUIPMENT</b><small>CATALOGUE</small></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> ABOUT THE CATALOGUE</p>
+          <h2>Clear information.<br><span>Better equipment choices.</span></h2>
+          <p>This website is a starting point for exploring laboratory electric heating equipment. Use the product pages to identify the equipment family and the information needed for a suitable configuration.</p>
+          <div class="about-points">
+            <div><span class="point-icon">✓</span><span><b>Product overview</b><small>Browse equipment by application and category.</small></span></div>
+            <div><span class="point-icon">✓</span><span><b>Specification-led enquiries</b><small>Ask about the technical details that matter to your process.</small></span></div>
+            <div><span class="point-icon">✓</span><span><b>Direct contact</b><small>Send a product enquiry or request a quotation.</small></span></div>
+          </div>
+          <a class="text-button" href="#contact">Contact the team <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> LET'S DISCUSS YOUR REQUIREMENTS</p>
+          <h2>Tell us what<br>you need to <span>heat.</span></h2>
+          <p>Share the equipment type and a few details about your application. The enquiry will be prepared for WhatsApp.</p>
+          <div class="contact-details">
+            <div class="contact-detail"><span class="contact-detail-icon">✆</span><span><small>WHATSAPP / PHONE</small><b data-phone-display>Update your contact number</b></span></div>
+            <div class="contact-detail"><span class="contact-detail-icon">✉</span><span><small>EMAIL</small><b data-email-display>Update your email address</b></span></div>
+          </div>
+        </div>
+
+        <form class="enquiry-form" id="enquiry-form">
+          <div class="form-topline"><span>PRODUCT ENQUIRY</span><span>01 / 01</span></div>
+          <div class="form-row">
+            <label>Your name<input type="text" name="name" placeholder="Name" autocomplete="name" required></label>
+            <label>Phone number<input type="tel" name="phone" placeholder="+20 ..." autocomplete="tel" required></label>
+          </div>
+          <label>Equipment of interest
+            <select name="product" id="enquiry-product">
+              <option value="Not sure yet">Not sure yet</option>
+              <option>Muffle Furnace</option><option>Tube Furnace</option><option>Laboratory Hot Plate</option><option>Drying Oven</option><option>Heating Mantle</option><option>Laboratory Water Bath</option><option>Other / Custom requirement</option>
+            </select>
+          </label>
+          <label>Tell us about your application<textarea name="message" rows="4" placeholder="For example: required temperature, chamber size, sample type, power supply..."></textarea></label>
+          <button class="button button-primary form-submit" type="submit">Prepare WhatsApp enquiry <span aria-hidden="true">↗</span></button>
+          <p class="form-privacy">Your details are used to prepare the enquiry message. Nothing is submitted to this website.</p>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M9 30V12.5A3.5 3.5 0 0 1 12.5 9h15a3.5 3.5 0 0 1 3.5 3.5V30H9Z" stroke="currentColor" stroke-width="2"/><path d="M14 25V16h12v9H14Z" stroke="currentColor" stroke-width="2"/><path d="M17 21c1.8-1.3 1.8-3.2 0-4.8M21 22c1.8-1.3 1.8-3.2 0-4.8M25 21c1.8-1.3 1.8-3.2 0-4.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M15 30v2m10-2v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span class="brand-copy"><strong data-brand>YOUR COMPANY</strong><small>LABORATORY EQUIPMENT</small></span>
+      </a>
+      <p>Laboratory electric heating equipment<br>Product catalogue and quotation enquiries.</p>
+      <div class="footer-links"><a href="#products">Products</a><a href="#solutions">What we offer</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> <span data-brand>YOUR COMPANY</span>. All rights reserved.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <div class="modal-backdrop" id="product-modal" hidden>
+    <section class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description">
+      <button class="modal-close" type="button" aria-label="Close product details">×</button>
+      <div class="modal-art"><img id="modal-image" src="assets/muffle-furnace.svg" alt=""></div>
+      <div class="modal-content">
+        <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> PRODUCT OVERVIEW</p>
+        <p class="modal-category" id="modal-category">FURNACES</p>
+        <h2 id="modal-title">Muffle Furnace</h2>
+        <p id="modal-description"></p>
+        <div class="spec-list">
+          <div><span>Temperature range</span><b>Confirm per model</b></div>
+          <div><span>Chamber / working size</span><b>Select to suit application</b></div>
+          <div><span>Power and supply</span><b>Confirm per model</b></div>
+          <div><span>Controller options</span><b>Confirm available options</b></div>
+        </div>
+        <p class="spec-note">These are selection points, not product specifications. Final technical data must be confirmed against the selected model.</p>
+        <a class="button button-primary modal-quote" id="modal-quote" href="#contact">Enquire about this product <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

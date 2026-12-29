@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Laboratory equipment illustration"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6f8fa"/><stop offset="1" stop-color="#e6ebef"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9fbfc"/><stop offset=".45" stop-color="#aeb9c4"/><stop offset="1" stop-color="#e4e9ed"/></linearGradient>
+  <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#33465d"/><stop offset="1" stop-color="#14243a"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd18d"/><stop offset="1" stop-color="#c27e34"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="11"/><feOffset dy="13"/><feComponentTransfer><feFuncA type="linear" slope=".19"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><ellipse cx="320" cy="405" rx="205" ry="24" fill="#cad2da" opacity=".55"/>
+<g filter="url(#shadow)">
+ <path d="M111 185 160 151l371 0-47 34Z" fill="#f8fafb" stroke="#a7b2bc" stroke-width="2"/>
+ <path d="M111 185h373v115H111Z" fill="url(#metal)" stroke="#8493a0" stroke-width="2"/>
+ <path d="m484 185 47-34v115l-47 34Z" fill="#8393a1"/>
+ <path d="M141 205h326v67H141Z" rx="8" fill="#26394f"/>
+ <path d="M156 218h297v40H156Z" fill="#101d2d"/>
+ <path d="M166 238h279" stroke="#e3a65a" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+ <path d="M96 222 141 208v64l-45 16Z" fill="#9eaab5" stroke="#748391" stroke-width="2"/>
+ <ellipse cx="98" cy="254" rx="19" ry="34" fill="#dfe5e9" stroke="#7d8c9a" stroke-width="3"/>
+ <ellipse cx="98" cy="254" rx="9" ry="23" fill="#18283b"/>
+ <path d="M475 218h34v59h-34Z" fill="#aab5bf" stroke="#748391" stroke-width="2"/>
+ <ellipse cx="510" cy="247" rx="17" ry="31" fill="#dce3e8" stroke="#748391" stroke-width="3"/>
+ <ellipse cx="510" cy="247" rx="8" ry="21" fill="#18283b"/>
+ <rect x="384" y="293" width="75" height="28" rx="4" fill="#26394f"/><rect x="394" y="299" width="26" height="12" rx="2" fill="#9dcac8"/><circle cx="434" cy="305" r="4" fill="#e3a65a"/>
+ <path d="M158 300v22m293-22v22" stroke="#54677b" stroke-width="9" stroke-linecap="round"/><path d="M143 322h335" stroke="#7b8997" stroke-width="7" stroke-linecap="round"/>
+</g>
+</svg>
